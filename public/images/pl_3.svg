@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="88" viewBox="0 0 87 88" fill="none">
+  <g id="Layer_1" clip-path="url(#clip0_318_443)">
+    <path id="Vector" d="M70.0138 17.1931C74.4832 17.1931 78.1053 13.5844 78.1053 9.13398C78.1053 4.68352 74.4821 1.07483 70.0138 1.07483C65.5455 1.07483 61.9224 4.68352 61.9224 9.13398C61.9224 13.5844 65.5455 17.1931 70.0138 17.1931Z" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M32.894 18.2667H13.4512" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M32.894 27.069H13.4512" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_4" d="M25.8245 35.8711H13.4512" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_5" d="M45.2673 30.5895V23.5472L55.8726 12.9841H45.2673V5.94179C45.2673 3.99733 43.6848 2.42114 41.7325 2.42114H4.61264C2.66038 2.42114 1.07788 3.99733 1.07788 5.94179V51.7155C1.07788 53.66 2.66038 55.2362 4.61264 55.2362H41.7314C43.6837 55.2362 45.2662 53.66 45.2662 51.7155V48.1949" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_6" d="M70.0139 86.9263V51.7167" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_7" d="M78.8513 32.3505V83.7053C78.8513 85.4844 77.4036 86.9263 75.6173 86.9263H64.4094C62.6231 86.9263 61.1754 85.4844 61.1754 83.7053V32.3505L54.4573 40.3795C53.1141 41.9847 51.1241 42.9135 49.0252 42.9135H40.1641C38.2495 42.9135 36.5344 41.4855 36.4342 39.5818C36.3275 37.5514 37.9488 35.8711 39.9646 35.8711H48.6662L57.1717 25.8589C57.5921 25.365 58.0696 24.9248 58.613 24.5683C60.189 23.5354 63.7626 21.7864 69.9384 21.7864C73.4247 21.7864 76.6684 22.3436 79.3095 23.0147C83.2129 24.0068 85.9219 27.5263 85.9219 31.5387V48.195C85.9219 51.1122 83.5482 53.4765 80.6193 53.4765H78.8513" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_318_443">
+      <rect width="87" height="88" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

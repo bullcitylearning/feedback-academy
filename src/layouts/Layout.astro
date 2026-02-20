@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string;
+}
+
+const {
+  title,
+  description = "At Feedback Academy, our goal is to empower people to have authentic, human conversations that lead to greater growth and connection.",
+  ogImage = "/images/Website-hero-stocksy-2772922.jpg"
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title} - Feedback Academy</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={`${title} - Feedback Academy`} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/images/cropped-Frame-32x32.png" sizes="32x32" />
+  <link rel="icon" href="/images/cropped-Frame-192x192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/images/cropped-Frame-180x180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@300;400;600;700&display=swap&family=Oswald:wght@400;500&display=swap&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-background min-h-screen">
+  <div id="page">
+    <a href="#content" class="sr-only">Skip to content</a>
+    <Header />
+    <div id="content">
+      <section id="primary" class="relative z-10">
+        <main id="main">
+          <slot />
+        </main>
+      </section>
+    </div>
+    <Footer />
+  </div>
+</body>
+</html>

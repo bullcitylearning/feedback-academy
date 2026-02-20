@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="72" viewBox="0 0 71 72" fill="none">
+  <g id="Group 11">
+    <path id="Vector" d="M11.3741 20.5937C14.5572 20.5937 17.1376 18.029 17.1376 14.8653C17.1376 11.7016 14.5572 9.13696 11.3741 9.13696C8.19091 9.13696 5.61047 11.7016 5.61047 14.8653C5.61047 18.029 8.19091 20.5937 11.3741 20.5937Z" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_2" d="M49.0652 10.8012C44.8482 10.7394 41.4418 13.9992 41.3474 18.1115C41.299 20.2322 42.1786 21.7683 43.3596 23.3487C44.3954 24.735 45.1528 24.8776 45.5763 26.95" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_3" d="M49.0654 10.8012C53.2824 10.7394 56.6888 13.9992 56.7832 18.1115C56.8316 20.2322 55.952 21.7683 54.771 23.3487C53.7352 24.735 52.8239 24.8768 52.4004 26.9492" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_4" d="M52.4004 26.9492L52.3766 26.95L45.6874 26.9508" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_5" d="M49.0654 32.0494H50.8554L52.4004 29.4993V26.9492" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_6" d="M45.5755 26.9492V29.4993L47.2752 32.0494H48.9883" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_7" d="M49.0685 5.7002V6.8465" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_8" d="M58.0339 9.39185L57.2186 10.2015" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_9" d="M61.7472 18.3025H60.5948" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_10" d="M58.0339 27.213L57.2186 26.4026" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_11" d="M40.1031 27.213L40.9176 26.4026" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_12" d="M36.3889 18.3025H37.542" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_13" d="M40.1031 9.39185L40.9176 10.2015" stroke="white" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_14" d="M17.1367 62.9805V27.4673L32.2932 25.4591C33.5146 25.2975 34.4267 24.2621 34.4267 23.0374C34.4267 21.6883 33.3258 20.5942 31.968 20.5942H11.374C6.28136 20.5942 1 22.8853 1 29.7591V34.948C1 37.4941 2.01757 39.9356 3.82905 41.7355L5.61039 43.506V62.9813" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_15" d="M11.3741 44.6509V62.9806" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_16" d="M28.5267 19.4479V1.11816H69.8164V38.9232H28.5267V30.9038" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_17" d="M36.5547 57.7926C39.7221 57.7926 42.2898 55.228 42.2898 52.0643C42.2898 48.9006 39.7221 46.3359 36.5547 46.3359C33.3874 46.3359 30.8197 48.9006 30.8197 52.0643C30.8197 55.228 33.3874 57.7926 36.5547 57.7926Z" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_18" d="M27.3799 71V66.9566C27.3799 60.0828 31.5843 57.7917 35.6379 57.7917H37.4731C41.5268 57.7917 45.7311 60.0828 45.7311 66.9566V71" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_19" d="M60.5949 57.7926C63.778 57.7926 66.3584 55.228 66.3584 52.0643C66.3584 48.9006 63.778 46.3359 60.5949 46.3359C57.4117 46.3359 54.8313 48.9006 54.8313 52.0643C54.8313 55.228 57.4117 57.7926 60.5949 57.7926Z" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+    <path id="Vector_20" d="M51.374 71V66.9566C51.374 60.0828 55.599 57.7917 59.6732 57.7917H61.5172C65.5914 57.7917 69.8164 60.0828 69.8164 66.9566V71" stroke="#F18E26" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"></path>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CalloutCTA from '../components/CalloutCTA.astro';
+---
+
+<Layout title="Contact Us | Feedback Academy">
+  <section class="bg-[#000D16] py-24">
+    <div class="page-content max-w-6xl mx-auto px-6">
+      <h2 class="font-['Source_Serif_Pro'] text-4xl md:text-5xl font-bold text-[#F18E26] mb-16 text-center">
+        Contact Us
+      </h2>
+
+      <div class="grid md:grid-cols-[1fr_1px_1fr] gap-8 md:gap-12 items-start">
+        <!-- Left: Text content -->
+        <div class="space-y-6">
+          <p class="font-['Source_Sans_Pro'] text-xl text-white leading-relaxed">
+            It's time for a new approach to feedback.
+          </p>
+          <p class="font-['Source_Sans_Pro'] text-lg text-gray-300 leading-relaxed">
+            Adaptive Feedback is a more human approach to feedback. During our conversation, we can talk through your goals, share more about how Adaptive Feedback can be implemented at your organization and any questions you may have.
+          </p>
+          <p class="font-['Source_Sans_Pro'] text-xl text-white leading-relaxed font-semibold">
+            Let's build a true feedback culture... together!
+          </p>
+        </div>
+
+        <!-- Middle: Vertical divider -->
+        <div class="hidden md:block w-px bg-white/50 self-stretch"></div>
+
+        <!-- Right: HubSpot form -->
+        <div>
+          <div id="hubspot-form-contact"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline src="https://js.hsforms.net/forms/embed/v2.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.hbspt) {
+        hbspt.forms.create({
+          region: "na1",
+          portalId: "390615",
+          formId: "77159f9a-d69c-46c8-be25-dd5168a20a0f",
+          target: "#hubspot-form-contact"
+        });
+      }
+    });
+  </script>
+</Layout>
+
+<style>
+  :global(#hubspot-form-contact .hs-form) {
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+  :global(#hubspot-form-contact .hs-form label) {
+    color: white;
+  }
+  :global(#hubspot-form-contact .hs-form input[type="text"]),
+  :global(#hubspot-form-contact .hs-form input[type="email"]),
+  :global(#hubspot-form-contact .hs-form textarea),
+  :global(#hubspot-form-contact .hs-form select) {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+  }
+  :global(#hubspot-form-contact .hs-form .hs-button) {
+    background-color: #F18E26;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  :global(#hubspot-form-contact .hs-form .hs-button:hover) {
+    background-color: #d97a1e;
+  }
+</style>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="79" viewBox="0 0 79 79" fill="none">
+  <g id="Layer_1" clip-path="url(#clip0_320_567)">
+    <path id="Vector" d="M39.128 77.256C60.1855 77.256 77.256 60.1855 77.256 39.128C77.256 18.0705 60.1855 1 39.128 1C18.0705 1 1 18.0705 1 39.128C1 60.1855 18.0705 77.256 39.128 77.256Z" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M39.1279 1V7.255" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M77.255 39.1279H71" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_4" d="M39.1279 77.255V71" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_5" d="M1 39.1279H7.255" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_6" d="M51.6255 25.0349L21.9805 36.6859L35.0005 41.6589L39.9735 54.6799L51.6255 25.0349Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_320_567">
+      <rect width="78.255" height="78.255" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

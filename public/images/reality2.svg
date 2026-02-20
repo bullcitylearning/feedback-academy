@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="76" viewBox="0 0 90 76" fill="none">
+  <g id="Layer_1" clip-path="url(#clip0_318_467)">
+    <path id="Vector" d="M77.8255 51.421V58.1383C77.8255 60.8336 75.6225 63.0177 72.906 63.0177H40.5366C39.8023 63.0177 39.0985 63.307 38.5803 63.8219L27.9342 74.3811C26.4885 75.8151 24.0168 74.7994 24.0168 72.7718V64.0609C24.0168 63.4853 23.5463 63.0187 22.9659 63.0187H21.2496C18.5322 63.0187 16.3301 60.8336 16.3301 58.1393V25.9628C16.3301 23.2675 18.5331 21.0834 21.2496 21.0834H36.6985" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M12.5612 62.3463C11.1154 63.7802 8.64372 62.7645 8.64372 60.7369V52.026C8.64372 51.4504 8.17329 50.9838 7.59289 50.9838H5.87655C3.1591 50.9838 0.957031 48.7987 0.957031 46.1044V13.9288C0.957031 11.2335 3.16006 9.04944 5.87655 9.04944H40.8496" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M56.9746 15.7924L74.0777 32.756" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_4" d="M74.0777 15.7924L56.9746 32.756" stroke="white" stroke-width="1.61" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_5" d="M65.5259 47.6009C78.5146 47.6009 89.044 37.1574 89.044 24.2746C89.044 11.3919 78.5146 0.948364 65.5259 0.948364C52.5372 0.948364 42.0078 11.3919 42.0078 24.2746C42.0078 37.1574 52.5372 47.6009 65.5259 47.6009Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_318_467">
+      <rect width="90" height="76" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="53" viewBox="0 0 82 53" fill="none">
+  <g id="Vrstva_1" clip-path="url(#clip0_248_318)">
+    <g id="Group">
+      <path id="Vector" d="M40.9998 29.5791C44.5222 29.5791 47.3776 26.7268 47.3776 23.2083C47.3776 19.6897 44.5222 16.8374 40.9998 16.8374C37.4775 16.8374 34.6221 19.6897 34.6221 23.2083C34.6221 26.7268 37.4775 29.5791 40.9998 29.5791Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path id="Vector_2" d="M54.1362 15.9016C55.3444 18.0641 56.0332 20.556 56.0332 23.2081C56.0332 25.8602 55.3444 28.3521 54.1362 30.5145" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path id="Vector_3" d="M27.8635 30.5145C26.6554 28.3521 25.9666 25.8602 25.9666 23.2081C25.9666 20.556 26.6554 18.0641 27.8635 15.9016" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path id="Vector_4" d="M60.9041 12.1375C62.7345 15.4139 63.7777 19.19 63.7777 23.2082C63.7777 27.2264 62.7345 31.0024 60.9041 34.2789" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path id="Vector_5" d="M21.0958 34.2789C19.2654 31.0024 18.2222 27.2264 18.2222 23.2082C18.2222 19.19 19.2654 15.4139 21.0958 12.1375" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </g>
+    <path id="Vector_6" d="M75.983 0.910156H6.017C3.19711 0.910156 0.911133 3.19365 0.911133 6.01048V40.4049C0.911133 43.2217 3.19711 45.5052 6.017 45.5052H36.0791L41 52.089L45.9209 45.5052H75.983C78.8029 45.5052 81.0889 43.2217 81.0889 40.4049V6.01048C81.0889 3.19365 78.8029 0.910156 75.983 0.910156Z" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_248_318">
+      <rect width="82" height="53" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

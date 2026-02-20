@@ -1,0 +1,42 @@
+---
+const currentPath = Astro.url.pathname;
+const navItems = [
+  { label: 'About', href: '/about/' },
+  { label: 'Workshops', href: '/adaptive-feedback-workshops/' },
+  { label: 'Online Training', href: '/online-training/' },
+  { label: 'Resources', href: '/resources/' },
+  { label: 'Insights', href: '/insights/' },
+];
+---
+
+<header class="page-content">
+  <nav class="flex flex-col md:flex-row md:items-center py-10 z-10 relative">
+    <a href="/">
+      <img src="/images/Frame.png" alt="Feedback Academy" class="w-40 md:w-48" />
+    </a>
+
+    <div class="mt-5 md:mt-0 md:ml-auto md:mr-10">
+      <div class="text-white">
+        <ul class="flex space-x-10 font-sans">
+          {navItems.map(item => (
+            <li>
+              <a
+                href={item.href}
+                class:list={[
+                  'hover:text-secondary transition-colors',
+                  { 'text-secondary': currentPath === item.href }
+                ]}
+              >
+                <span>{item.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <a href="/contact-us/" class="btn-outline hidden md:block" style="border-color: rgba(255, 255, 255, 0.30)">
+      Contact us
+    </a>
+  </nav>
+</header>

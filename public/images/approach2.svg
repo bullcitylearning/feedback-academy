@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="87" viewBox="0 0 85 87" fill="none">
+  <g id="Layer_1" clip-path="url(#clip0_320_580)">
+    <path id="Vector" d="M59.111 70.0796V76.1211C59.111 77.6554 57.8464 78.8999 56.2871 78.8999H23.107C22.2409 78.8999 21.4234 79.2911 20.8877 79.9607L16.4968 85.4532C15.8494 86.2624 14.5935 86.2337 13.9859 85.3949L10.1219 80.065C9.59212 79.3342 8.73571 78.8999 7.82293 78.8999H3.79558C2.23636 78.8999 0.97168 77.6554 0.97168 76.1211V40.8149C0.97168 39.2806 2.23636 38.0361 3.79558 38.0361H19.4102" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M28.7126 63.07H61.8927C62.7588 63.07 63.5764 63.4613 64.112 64.1309L68.5029 69.6234C69.1503 70.4326 70.4062 70.4039 71.0138 69.565L74.8778 64.2351C75.4076 63.5043 76.264 63.07 77.1768 63.07H81.2041C82.7634 63.07 84.028 61.8256 84.028 60.2913V24.9851C84.028 23.4508 82.7634 22.2063 81.2041 22.2063H28.7126C27.1534 22.2063 25.8887 23.4508 25.8887 24.9851V60.2913C25.8887 61.8256 27.1534 63.07 28.7126 63.07Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M59.9491 15.6923V9.3523C59.9491 8.0533 58.8789 7.0011 57.5597 7.0011H29.4821C28.7491 7.0011 28.057 6.67013 27.604 6.10386L23.8887 1.45599C23.3414 0.771099 22.278 0.795012 21.7637 1.50477L18.4946 6.0149C18.0465 6.63378 17.3213 7.0011 16.5495 7.0011H13.1413C11.8212 7.0011 10.752 8.05426 10.752 9.3523V30.8029" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_4" d="M36.0732 39.0146H68.5574" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_5" d="M36.2871 46.2605H54.2454" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_320_580">
+      <rect width="85" height="87" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CalloutCTA from '../components/CalloutCTA.astro';
+---
+
+<Layout title="About" description="When we elevate our work conversations in a genuinely authentic way, we not only become better at our jobs, we also feel greater connection to our work and get closer to expressing our true selves.">
+
+  <!-- Hero: media-text with image on RIGHT -->
+  <div class="fa-media-bg-right">
+    <figure class="media-figure">
+      <img src="/images/Stocksy_txp18731199QaY300_OriginalDelivery_1938770-1024x682.jpg" alt="About the Feedback Academy" class="w-full" />
+    </figure>
+    <div class="media-content">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight" style="border-bottom: 4px solid var(--color-secondary); display: inline-block; padding-bottom: 0.25em;">About the Feedback Academy</h1>
+    </div>
+  </div>
+
+  <div class="h-[100px]"></div>
+
+  <!-- Our mission -->
+  <div class="page-content max-w-4xl">
+    <h2 class="text-3xl md:text-4xl mb-6">Our mission</h2>
+    <p>When we elevate our work conversations in a genuinely authentic way, we not only become better at our jobs, we also feel greater connection to our work and get closer to expressing our true selves. At Feedback Academy, our goal is to empower people to have authentic, human conversations that lead to greater growth and connection.</p>
+  </div>
+
+  <div class="h-[80px]"></div>
+
+  <!-- Who we are -->
+  <div class="page-content max-w-4xl">
+    <h2 class="text-3xl md:text-4xl mb-6">Who we are</h2>
+    <p>Feedback Academy was created by <a href="http://bcltraining.com" target="_blank" class="text-secondary underline">BCL</a>, a custom learning agency based in Durham, North Carolina. Since 2013, BCL has use its advanced understanding of learning psychology and instructional design to help some of the world's leading organizations, like Google, Intuit, UNICEF, WHO, and many others, solve their most pressing human performance challenges.</p>
+  </div>
+
+  <div class="h-[80px]"></div>
+
+  <!-- CTA Button -->
+  <div class="page-content max-w-4xl">
+    <a href="/adaptive-feedback/" class="btn-primary">Learn more about Adaptive Feedback</a>
+  </div>
+
+  <div class="h-[40px]"></div>
+
+  <CalloutCTA />
+
+</Layout>

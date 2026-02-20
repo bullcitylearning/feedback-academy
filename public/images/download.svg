@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="27" viewBox="0 0 23 27" fill="none">
+  <g id="Vrstva_1" clip-path="url(#clip0_665_184)">
+    <path id="Vector" d="M22.23 21.446C22.23 22.966 20.998 24.198 19.478 24.198H3.252C1.732 24.198 0.5 22.966 0.5 21.446" stroke="#F18E26" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M11.3652 1V13.5" stroke="#F18E26" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M11.3651 19.5L6.60205 13.5H16.1281L11.3651 19.5Z" fill="#F18E26"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_665_184">
+      <rect width="22.73" height="26.699" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

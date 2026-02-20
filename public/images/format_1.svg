@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="77" viewBox="0 0 52 77" fill="none">
+  <g id="Vrstva_1" clip-path="url(#clip0_248_326)">
+    <path id="Vector" d="M51.1735 26.0894C51.1735 40.0405 26 68.9593 26 68.9593C26 68.9593 0.826416 40.0405 0.826416 26.0894C0.826416 12.1383 12.0967 0.829346 26 0.829346C39.9033 0.829346 51.1735 12.1383 51.1735 26.0894Z" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_2" d="M36.7645 66.269C40.7529 67.2866 43.3091 68.8564 43.3091 70.6178C43.3091 73.6845 35.5595 76.1707 26 76.1707C16.4405 76.1707 8.69092 73.6845 8.69092 70.6178C8.69092 68.8564 11.2479 67.2857 15.2355 66.269" stroke="#F18E26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    <path id="Vector_3" d="M25.9999 31.609C29.7258 31.609 32.7462 28.5782 32.7462 24.8395C32.7462 21.1009 29.7258 18.0701 25.9999 18.0701C22.2741 18.0701 19.2537 21.1009 19.2537 24.8395C19.2537 28.5782 22.2741 31.609 25.9999 31.609Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  </g>
+  <defs>
+    <clipPath id="clip0_248_326">
+      <rect width="52" height="77" fill="white"></rect>
+    </clipPath>
+  </defs>
+</svg>

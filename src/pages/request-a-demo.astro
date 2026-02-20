@@ -1,0 +1,92 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CalloutCTA from '../components/CalloutCTA.astro';
+---
+
+<Layout title="Request a Demo | Feedback Academy">
+  <section class="bg-[#000D16] py-24">
+    <div class="page-content max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-[1fr_1px_1fr] gap-8 md:gap-12 items-start">
+        <!-- Left: Video overview -->
+        <div>
+          <h2 class="font-['Source_Serif_Pro'] text-3xl md:text-4xl font-bold text-[#F18E26] mb-6">
+            Here's a 30-second overview of Feedback Academy.
+          </h2>
+          <p class="font-['Source_Sans_Pro'] text-lg text-gray-300 leading-relaxed mb-8">
+            You'll get a glimpse into the content, learning experience and admin features.
+          </p>
+          <div class="rounded-lg overflow-hidden">
+            <video
+              controls
+              poster="/images/video-btn.png"
+              class="w-full rounded-lg"
+            >
+              <source src="/videos/fa_marketing_v3_30sec_final_cut_1-1080p.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+
+        <!-- Middle: Vertical divider -->
+        <div class="hidden md:block w-px bg-white/50 self-stretch"></div>
+
+        <!-- Right: Demo form -->
+        <div>
+          <h2 class="font-['Source_Serif_Pro'] text-3xl md:text-4xl font-bold text-[#F18E26] mb-6">
+            See Feedback Academy in action.
+          </h2>
+          <p class="font-['Source_Sans_Pro'] text-lg text-gray-300 leading-relaxed mb-8">
+            Get a free customized demo, get answers to your specific questions and see how Feedback Academy can help you create a feedback culture.
+          </p>
+          <div id="hubspot-form-demo"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline src="https://js.hsforms.net/forms/embed/v2.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.hbspt) {
+        hbspt.forms.create({
+          region: "na1",
+          portalId: "390615",
+          formId: "b0ff3401-6052-46cf-a755-b77f02e1b750",
+          target: "#hubspot-form-demo"
+        });
+      }
+    });
+  </script>
+</Layout>
+
+<style>
+  :global(#hubspot-form-demo .hs-form) {
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+  :global(#hubspot-form-demo .hs-form label) {
+    color: white;
+  }
+  :global(#hubspot-form-demo .hs-form input[type="text"]),
+  :global(#hubspot-form-demo .hs-form input[type="email"]),
+  :global(#hubspot-form-demo .hs-form textarea),
+  :global(#hubspot-form-demo .hs-form select) {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+  }
+  :global(#hubspot-form-demo .hs-form .hs-button) {
+    background-color: #F18E26;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  :global(#hubspot-form-demo .hs-form .hs-button:hover) {
+    background-color: #d97a1e;
+  }
+</style>

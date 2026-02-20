@@ -1,0 +1,33 @@
+---
+interface Props {
+  heading?: string;
+  subtext?: string;
+  buttonText?: string;
+  buttonHref?: string;
+}
+
+const {
+  heading = "Interested in more?",
+  subtext = "We will be happy to advise you.",
+  buttonText = "Contact Us",
+  buttonHref = "/contact-us/"
+} = Astro.props;
+---
+
+<div class="max-w-4xl mx-auto my-12">
+  <div class="fa-callout">
+    <div>
+      <h2 class="text-secondary text-3xl md:text-[45px] font-serif font-bold leading-tight">{heading}</h2>
+      <p class="mt-2">{subtext}</p>
+    </div>
+    <div class="hidden md:block flex-shrink-0">
+      <img src="/images/arrow-right.svg" alt="" class="w-[170px]" />
+    </div>
+    <div class="flex-shrink-0">
+      <a href={buttonHref} class="btn-primary inline-flex items-center gap-2">
+        <img src="/images/arrow-right.png" alt="" class="w-[23px] inline" />
+        {buttonText}
+      </a>
+    </div>
+  </div>
+</div>

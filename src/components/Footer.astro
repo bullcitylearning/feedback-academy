@@ -1,0 +1,61 @@
+---
+const companyLinks = [
+  { label: 'About', href: '/about/' },
+  { label: 'Adaptive Feedback', href: '/adaptive-feedback/' },
+  { label: 'Workshops', href: '/adaptive-feedback-workshops/' },
+  { label: 'Online Training', href: '/online-training/' },
+  { label: 'Resources', href: '/resources/' },
+  { label: 'Insights', href: '/insights/' },
+  { label: 'Contact Us', href: '/contact-us/' },
+];
+const privacyLinks = [
+  { label: 'Privacy', href: '/privacy/' },
+  { label: 'Sitemap', href: '/sitemap/' },
+];
+---
+
+<footer class="page-content">
+  <div class="divide-y divide-white/20 space-y-32 pt-40">
+    <div class="flex flex-col md:flex-row space-y-10 md:space-y-0 md:space-x-20">
+      <div class="md:w-2/6">
+        <a href="/" class="mb-14 inline-block">
+          <img src="/images/Frame.png" alt="Feedback Academy" class="w-40 md:w-48" />
+        </a>
+        <p class="text-white font-serif">
+          At its core, feedback is a moment between people. There's often too much focus on formal structures and frameworks and too little on teaching employees to navigate the sometimes tricky but always human moments. Feedback Academy starts from a foundation of fundamental human psychology.
+        </p>
+      </div>
+
+      <div class="w-full grid gap-10 md:grid-cols-3">
+        <nav>
+          <div class="text-2xl font-bold text-white/30 mb-7">Company</div>
+          <ul class="space-y-3 text-white/50 font-semibold text-lg">
+            {companyLinks.map(link => (
+              <li>
+                <a href={link.href} class="hover:text-secondary transition-colors">{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <nav>
+          <div class="text-2xl font-bold text-white/30 mb-7">Privacy</div>
+          <ul class="space-y-3 text-white/50 font-semibold text-lg">
+            {privacyLinks.map(link => (
+              <li>
+                <a href={link.href} class="hover:text-secondary transition-colors">{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div class="py-10 flex flex-col space-y-3 md:space-y-0 md:flex-row md:justify-between">
+      <p class="text-white/50 text-lg font-semibold">
+        &copy; Copyright 2025
+        <a href="/" class="text-tertiary">Feedback Academy</a>
+        All rights reserved
+      </p>
+    </div>
+  </div>
+</footer>

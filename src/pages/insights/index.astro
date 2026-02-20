@@ -1,0 +1,75 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CalloutCTA from '../../components/CalloutCTA.astro';
+
+const articles = [
+  {
+    title: "Why We Struggle with Feedback",
+    slug: "why-we-struggle-with-feedback"
+  },
+  {
+    title: "Three Signs You May Have a Feedback Problem at Your Organization",
+    slug: "three-signs-you-may-have-a-feedback-problem-at-your-organization"
+  },
+  {
+    title: "How to Know If You Need Coaching or Feedback Training (Or Both)",
+    slug: "how-to-know-if-you-need-coaching-or-feedback-training-or-both"
+  },
+  {
+    title: "So You're Doing Away with Annual Reviews: What Do You Do Instead?",
+    slug: "so-youre-doing-away-with-annual-reviews-what-do-you-do-instead"
+  },
+  {
+    title: "The Way We Teach People to Give Feedback Is in Need of Reform",
+    slug: "the-way-we-teach-people-to-give-feedback-is-in-need-of-reform"
+  },
+  {
+    title: "Is It Time to Retire the Feedback Sandwich?",
+    slug: "is-it-time-to-retire-the-feedback-sandwich"
+  },
+  {
+    title: "Is Feedback the Antidote to Quiet Quitting and the Great Resignation?",
+    slug: "is-feedback-the-antidote-to-quiet-quitting-and-the-great-resignation"
+  },
+  {
+    title: "How Better Feedback Can Mean Better Business",
+    slug: "how-better-feedback-can-mean-better-business"
+  }
+];
+---
+
+<Layout title="Insights | Feedback Academy">
+  <section class="bg-[#000D16] py-24">
+    <div class="page-content max-w-6xl mx-auto px-6">
+      <!-- Header -->
+      <div class="text-center mb-16">
+        <h1 class="font-['Source_Serif_Pro'] text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
+          Insights
+        </h1>
+        <p class="font-['Source_Sans_Pro'] text-xl text-gray-300">
+          Thoughts and perspectives on feedback culture
+        </p>
+      </div>
+
+      <!-- Article Cards -->
+      <div class="grid sm:grid-cols-2 gap-6">
+        {articles.map((article) => (
+          <a
+            href={`/insights/${article.slug}/`}
+            class="group block bg-[#0a1a2a] rounded-lg p-8 border border-white/10 hover:border-[#F18E26]/50 hover:bg-[#0d2035] transition-all duration-300"
+          >
+            <h2 class="font-['Source_Serif_Pro'] text-xl md:text-2xl font-bold text-white group-hover:text-[#F18E26] transition-colors duration-300 mb-3">
+              {article.title}
+            </h2>
+            <span class="font-['Source_Sans_Pro'] text-[#F18E26] text-sm font-semibold inline-flex items-center gap-1 group-hover:gap-2 transition-all duration-300">
+              Read more
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
